@@ -1,0 +1,18 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1200" fill="#111111"/>
+  <rect width="900" height="1200" fill="url(#paint0_linear_1_3)" fill-opacity="0.92"/>
+  <circle cx="455" cy="392" r="264" fill="#D7E9EF" fill-opacity="0.74"/>
+  <path d="M264 1092C281 858 348 601 453 409C503 317 571 249 649 245C732 241 804 317 820 414C837 512 782 657 692 754C615 838 499 914 264 1092Z" fill="#FE784E" fill-opacity="0.88"/>
+  <path d="M395 493C441 440 511 411 574 416C635 420 697 462 720 531C740 592 719 660 663 700C606 741 532 742 469 721C404 700 352 655 347 593C344 560 357 537 395 493Z" fill="#FFF5EA"/>
+  <path d="M335 303C372 259 431 232 490 230C552 228 606 258 640 307C563 333 471 357 335 303Z" fill="#211C23"/>
+  <path d="M451 568C510 592 579 589 646 556" stroke="#222222" stroke-width="18" stroke-linecap="round"/>
+  <path d="M83 982C202 907 346 869 475 863" stroke="white" stroke-opacity="0.5" stroke-width="28" stroke-linecap="round"/>
+  <text x="76" y="1134" fill="#F8F5F0" font-family="Georgia, serif" font-size="118" letter-spacing="8">STUDIO</text>
+  <defs>
+    <linearGradient id="paint0_linear_1_3" x1="127" y1="161" x2="715" y2="1050" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#01162B"/>
+      <stop offset="0.48" stop-color="#8A4073"/>
+      <stop offset="1" stop-color="#F3774F"/>
+    </linearGradient>
+  </defs>
+</svg>

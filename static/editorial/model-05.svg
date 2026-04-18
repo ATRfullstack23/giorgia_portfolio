@@ -1,0 +1,16 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1200" fill="#CAE2DA"/>
+  <rect width="900" height="1200" fill="url(#paint0_linear_1_6)"/>
+  <path d="M177 1047C339 884 466 711 506 480C530 339 618 208 743 185C694 325 694 416 738 543C780 665 782 793 730 890C678 987 572 1058 177 1047Z" fill="#F6B07B" fill-opacity="0.88"/>
+  <path d="M250 1089C355 1003 435 905 501 770C564 642 651 573 743 579C764 667 739 772 676 861C606 962 471 1051 250 1089Z" fill="#F8F4F0"/>
+  <path d="M455 419C511 395 560 379 591 328C621 278 613 208 570 156C488 188 426 260 408 357C401 390 410 409 455 419Z" fill="#2C1F26"/>
+  <path d="M84 183C204 173 317 188 411 240" stroke="#F8F4F0" stroke-opacity="0.65" stroke-width="32" stroke-linecap="round"/>
+  <text x="96" y="1118" fill="#163036" font-family="Georgia, serif" font-size="112" letter-spacing="8">MOTION</text>
+  <defs>
+    <linearGradient id="paint0_linear_1_6" x1="102" y1="97" x2="792" y2="1132" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EFF6F1"/>
+      <stop offset="0.5" stop-color="#6CB4AC"/>
+      <stop offset="1" stop-color="#F6C39A"/>
+    </linearGradient>
+  </defs>
+</svg>

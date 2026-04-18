@@ -1,0 +1,17 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1200" fill="#EDE7DE"/>
+  <rect width="900" height="1200" fill="url(#paint0_linear_1_5)"/>
+  <path d="M246 1088C242 944 261 777 313 604C371 412 465 276 585 232C717 184 821 300 829 450C836 582 767 737 666 841C575 933 451 1004 246 1088Z" fill="#2E353F" fill-opacity="0.84"/>
+  <path d="M342 512C386 424 463 361 555 348C651 335 735 380 771 458C810 542 787 645 711 705C635 765 524 785 430 748C341 713 299 598 342 512Z" fill="#FBF4EC"/>
+  <path d="M462 351C518 320 580 323 635 353C604 394 543 430 429 429C427 392 434 367 462 351Z" fill="#1B1719"/>
+  <path d="M436 581C494 610 567 612 638 575" stroke="#191515" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="682" cy="228" r="137" fill="#F8D6A9" fill-opacity="0.72"/>
+  <text x="79" y="1120" fill="#FFFFFF" font-family="Georgia, serif" font-size="98" letter-spacing="14">PORTFOLIO</text>
+  <defs>
+    <linearGradient id="paint0_linear_1_5" x1="118" y1="101" x2="757" y2="1116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F9F4EC"/>
+      <stop offset="0.44" stop-color="#C5B9AA"/>
+      <stop offset="1" stop-color="#6B8490"/>
+    </linearGradient>
+  </defs>
+</svg>

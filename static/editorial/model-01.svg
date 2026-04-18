@@ -1,0 +1,18 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1200" fill="#E7D7C4"/>
+  <rect width="900" height="1200" fill="url(#paint0_linear_1_2)"/>
+  <circle cx="527" cy="280" r="210" fill="#F4C4AB" fill-opacity="0.9"/>
+  <path d="M236 1118C255 897 316 630 411 449C476 324 588 256 688 291C788 326 840 474 820 637C807 740 775 877 729 996L236 1118Z" fill="#4F312E" fill-opacity="0.88"/>
+  <path d="M357 538C392 405 479 310 576 281C673 252 750 319 757 432C763 531 707 627 618 675C529 723 422 705 375 633C362 613 353 578 357 538Z" fill="#F6EDE2"/>
+  <path d="M458 360C486 335 525 326 558 337C593 349 620 382 624 419C627 450 614 476 590 488C566 499 539 493 507 486C460 476 418 468 406 430C398 406 414 381 458 360Z" fill="#222222"/>
+  <path d="M409 576C461 602 538 604 603 571" stroke="#201A18" stroke-width="18" stroke-linecap="round"/>
+  <path d="M322 938C423 862 552 822 700 818" stroke="#F7F0E8" stroke-width="36" stroke-linecap="round" stroke-opacity="0.65"/>
+  <text x="74" y="116" fill="#1F1917" font-family="Georgia, serif" font-size="64" letter-spacing="12">GEORGIA</text>
+  <defs>
+    <linearGradient id="paint0_linear_1_2" x1="67" y1="64" x2="778" y2="1155" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7EEE1"/>
+      <stop offset="0.5" stop-color="#E5A893"/>
+      <stop offset="1" stop-color="#689D9E"/>
+    </linearGradient>
+  </defs>
+</svg>

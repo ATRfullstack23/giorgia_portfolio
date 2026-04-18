@@ -1,0 +1,18 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1200" fill="#DCE7E0"/>
+  <rect width="900" height="1200" fill="url(#paint0_linear_1_4)"/>
+  <circle cx="448" cy="239" r="179" fill="#FFF7EE" fill-opacity="0.82"/>
+  <path d="M173 1118C224 1003 266 867 303 724C347 553 400 419 477 329C546 249 641 208 720 243C808 282 857 392 829 524C793 697 662 909 173 1118Z" fill="#7A5B53" fill-opacity="0.92"/>
+  <path d="M332 508C370 410 448 335 547 318C646 301 738 357 767 449C794 535 763 631 699 691C635 750 539 771 446 748C348 724 296 602 332 508Z" fill="#FFF2E7"/>
+  <path d="M438 360C495 310 594 292 654 329C610 385 537 421 421 434C409 405 414 381 438 360Z" fill="#262221"/>
+  <path d="M434 590C484 617 560 619 630 583" stroke="#221D1B" stroke-width="18" stroke-linecap="round"/>
+  <path d="M85 1000C228 926 343 884 473 876" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="28" stroke-linecap="round"/>
+  <text x="77" y="112" fill="#241F1C" font-family="Georgia, serif" font-size="72" letter-spacing="16">MODEL</text>
+  <defs>
+    <linearGradient id="paint0_linear_1_4" x1="145" y1="91" x2="793" y2="1128" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6EEE3"/>
+      <stop offset="0.4" stop-color="#95B5A6"/>
+      <stop offset="1" stop-color="#E0B08F"/>
+    </linearGradient>
+  </defs>
+</svg>
