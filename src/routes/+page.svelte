@@ -17,16 +17,16 @@
 	}
 
 	const heroCards = [
-		{ title: 'Giorgia', subtitle: 'Signature portrait', image: '/editorial/landing-3.jpg' },
+		{ title: 'Giorgia', subtitle: 'Signature portrait', image: '/editorial/signature-portrait.jpg' },
 		{ title: 'Bold energy', subtitle: 'Color study', image: '/editorial/landing-2.jpg' },
-		{ title: 'Dominant woman', subtitle: 'Night edit', image: '/editorial/landing-1.jpg' }
+		{ title: 'Dominant woman', subtitle: 'Night edit', image: '/editorial/night-edit.jpg' }
 	];
 
 	const featureCards = [
 		{
 			title: 'Globetrotter',
 			copy: 'Always ready for new places and unforgettable connections.',
-			image: '/editorial/highlight-1.jpg'
+			image: '/editorial/globetrotter.jpg'
 		},
 		{
 			title: 'Elegant',
@@ -36,15 +36,15 @@
 		{
 			title: 'International',
 			copy: 'Fluent EN, open worldwide.',
-			image: '/editorial/highlight-3.jpg'
+			image: '/editorial/international.jpg'
 		}
 	];
 
 	const galleryRows = [
 		[
 			{ label: 'Shadow aesthetic', image: '/editorial/gallery-1.jpg' },
-			{ label: 'Intimate mood', image: '/editorial/gallery-2.jpg' },
-			{ label: 'Red control', image: '/editorial/gallery-3.jpg' }
+			{ label: 'Intimate mood', image: '/editorial/portfolio-2.jpg' },
+			{ label: 'Red control', image: '/editorial/portfolio-3.jpg' }
 		],
 		[
 			{ label: 'Night stare', image: '/editorial/gallery-4.jpg' },
